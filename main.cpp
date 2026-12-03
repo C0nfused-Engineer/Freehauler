@@ -1,6 +1,6 @@
 // Freehauler - a retro vector-graphics space captain game (raylib)
 //
-// Build: see the Makefile (or build_windows.bat). Two programs:
+// Build: see the Makefile (package.bat on Windows for a tester zip). Two programs:
 //   freehauler          the game: main menu, single player, multiplayer (host or join)
 //   freehauler_server   the dedicated server on its own (no window, no raylib; for a VPS)
 //

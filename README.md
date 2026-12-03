@@ -28,6 +28,8 @@ make RAYLIB_INC=C:/raylib/include RAYLIB_LIB=C:/raylib/lib
 
 > Keep the source lists in `Makefile` (`SIM`, `GAME_SRC`, `SERVER_SRC`) and `package.bat` in step when you add a `.cpp`.
 
+**Prebuilt Windows build:** download it from the [Releases](https://github.com/C0nfused-Engineer/Freehauler/releases) page.
+
 ## Running
 
 | Command | What it does |
@@ -249,7 +251,7 @@ Rules the code follows:
   - Seed-generated points of interest (derelicts, anomalies), with "found" flags kept in world deltas.
 
 ### Housekeeping
-- [ ] `main.cpp` and the Makefile mention `build_windows.bat`, which isn't in the repo: add it or drop the references.
+- [x] Dropped stale `build_windows.bat` references; moved the prebuilt exe to Releases and stopped tracking personal saves and settings.
 - [ ] Stale code comments: `main.cpp`'s code map still says goods are "ores (later: the commodity table)".
 - [ ] Keep build artifacts and local data out of git: `freehauler.exe`, `saves/`, `server_data/`.
 - [ ] Multiplayer hardening before a wider test: real accounts, encryption, IPv6.
