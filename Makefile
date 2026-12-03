@@ -5,7 +5,7 @@
 #   make server     freehauler_server(.exe)   the dedicated server on its own (no window, no raylib needed)
 #   make test       builds the game and runs the headless tests
 #
-# Windows: run from a MinGW-w64 shell as "mingw32-make" (or use build_windows.bat).
+# Windows: run from a MinGW-w64 shell as "mingw32-make". package.bat builds a static tester zip.
 # If raylib isn't on the compiler's default paths, point at it:
 #   make RAYLIB_INC=C:/raylib/include RAYLIB_LIB=C:/raylib/lib
 

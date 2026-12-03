@@ -1,1 +1,12 @@
 dist/
+
+# Build output
+freehauler
+freehauler_server
+*.exe
+*.o
+
+# Per-player runtime data (created by the game)
+settings.txt
+saves/
+server_data/
